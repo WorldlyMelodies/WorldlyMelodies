@@ -6,6 +6,7 @@
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
+  gtag('config', 'AW-18624993920');
 </script>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -135,5 +136,8 @@ const nav = document.querySelector('nav');
 toggle.addEventListener('click', () => nav.classList.toggle('open'));
 document.querySelectorAll('nav a').forEach(a => a.addEventListener('click', () => nav.classList.remove('open')));
 </script>
-</body>
+<script>
+  document.addEventListener('click',e=>{var a=e.target.closest('a[href*="gofund.me"]');if(a)gtag('event','conversion',{'send_to':'AW-18624993920/gbhCCJOq68kdEIC1i7FF','value':1.0,'currency':'USD'});});
+  
+</script></body>
 </html>

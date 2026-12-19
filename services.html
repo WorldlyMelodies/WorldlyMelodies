@@ -82,7 +82,7 @@ toggle.addEventListener('click', () => nav.classList.toggle('open'));
 document.querySelectorAll('nav a').forEach(a => a.addEventListener('click', () => nav.classList.remove('open')));
 </script>
 <script>
-  document.addEventListener('click',e=>{var a=e.target.closest('a[href*="gofund.me"]');if(!a)return;e.preventDefault();var href=a.href,done=false;var go=function(){if(!done){done=true;window.location.href=href;}};setTimeout(go,500);if(typeof gtag==='function'){gtag('event','conversion',{'send_to':'AW-18624993920/gbhCCJOq68kdEIC1i7FF','value':1.0,'currency':'USD','event_callback':go,'event_timeout':500});}else{go();}});
+  document.addEventListener('click',e=>{var a=e.target.closest('a[href*="gofund.me"]');if(!a)return;e.preventDefault();var href=a.href,done=false;var go=function(){if(!done){done=true;window.open(href,'_blank','noopener');}};setTimeout(go,500);if(typeof gtag==='function'){gtag('event','conversion',{'send_to':'AW-18624993920/gbhCCJOq68kdEIC1i7FF','value':1.0,'currency':'USD','event_callback':go,'event_timeout':500});}else{go();}});
   
 </script></body>
 </html>
